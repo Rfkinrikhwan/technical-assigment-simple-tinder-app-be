@@ -117,8 +117,9 @@ php artisan serve
 # Start the queue worker (in another terminal)
 php artisan queue:work
 
-# Start Vite (in another terminal)
-npm run dev
+# Start the schedule worker (in another terminal)
+php artisan schedule:work
+
 ```
 
 ## API Documentation
